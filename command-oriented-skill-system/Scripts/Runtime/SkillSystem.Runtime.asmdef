@@ -1,0 +1,16 @@
+{
+    "name": "SkillSystem.Runtime",
+    "rootNamespace": "SkillSystem.Runtime",
+    "references": [
+        "GUID:4d6258624487746589d55707f4697189"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
